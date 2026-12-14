@@ -1,10 +1,10 @@
 module github.com/makkes/shorty
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/onsi/gomega v1.44.0
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 )
 
 require (
