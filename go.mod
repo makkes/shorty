@@ -3,7 +3,7 @@ module github.com/makkes/shorty
 go 1.27
 
 require (
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.46.0
 	go.etcd.io/bbolt v1.5.1
 )
 
